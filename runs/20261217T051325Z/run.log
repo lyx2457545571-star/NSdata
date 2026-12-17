@@ -1,0 +1,160 @@
+cross1 not optimized
+cross2 not optimized
+cross1 not optimized
+cross2 not optimized
+cross1 not optimized
+cross2 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+add_pressure_diffusion not optimized
+add_pressure_diffusion not optimized
+add_pressure_diffusion not optimized
+cross1 not optimized
+cross2 not optimized
+cross1 not optimized
+cross2 not optimized
+RK4 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+ForwardEuler not optimized
+AB2 not optimized
+AB2 not optimized
+add_pressure_diffusion not optimized
+add_pressure_diffusion not optimized
+cross1 not optimized
+cross2 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+add_pressure_diffusion not optimized
+cross1 not optimized
+cross2 not optimized
+cross1 not optimized
+cross2 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+add_pressure_diffusion not optimized
+add_pressure_diffusion not optimized
+cross1 not optimized
+cross2 not optimized
+cross1 not optimized
+cross2 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+add_pressure_diffusion not optimized
+add_pressure_diffusion not optimized
+cross1 not optimized
+cross2 not optimized
+cross1 not optimized
+cross2 not optimized
+cross1 not optimized
+cross2 not optimized
+RK4 not optimized
+ForwardEuler not optimizedRK4 not optimized
+ForwardEuler not optimized
+
+AB2 not optimized
+AB2 not optimized
+add_pressure_diffusion not optimized
+add_pressure_diffusion not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+add_pressure_diffusion not optimized
+cross1 not optimized
+cross2 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+add_pressure_diffusion not optimized
+cross1 not optimized
+cross2 not optimized
+cross1 not optimized
+cross2 not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+add_pressure_diffusion not optimized
+RK4 not optimized
+ForwardEuler not optimized
+AB2 not optimized
+add_pressure_diffusion not optimized
+t=1.000; saved=0/300; E=0.009750; u_rms=0.139640; CFL=0.0391
+t=2.000; saved=0/300; E=0.038726; u_rms=0.278303; CFL=0.0933
+t=3.000; saved=0/300; E=0.071464; u_rms=0.378059; CFL=0.1272
+t=4.000; saved=0/300; E=0.099557; u_rms=0.446222; CFL=0.1466
+t=5.000; saved=0/300; E=0.113986; u_rms=0.477465; CFL=0.1624
+t=6.000; saved=0/300; E=0.126746; u_rms=0.503481; CFL=0.1531
+t=7.000; saved=0/300; E=0.136670; u_rms=0.522819; CFL=0.1442
+t=8.000; saved=0/300; E=0.146957; u_rms=0.542138; CFL=0.1627
+t=9.000; saved=0/300; E=0.158294; u_rms=0.562661; CFL=0.1758
+t=10.000; saved=0/300; E=0.160089; u_rms=0.565843; CFL=0.2057
+t=11.000; saved=0/300; E=0.165873; u_rms=0.575975; CFL=0.1908
+t=12.000; saved=0/300; E=0.165773; u_rms=0.575801; CFL=0.1972
+t=13.000; saved=0/300; E=0.163335; u_rms=0.571551; CFL=0.1807
+t=14.000; saved=0/300; E=0.157497; u_rms=0.561243; CFL=0.2050
+t=15.000; saved=0/300; E=0.151336; u_rms=0.550157; CFL=0.1765
+t=16.000; saved=0/300; E=0.146203; u_rms=0.540745; CFL=0.1526
+t=17.000; saved=0/300; E=0.143329; u_rms=0.535405; CFL=0.1608
+t=18.000; saved=0/300; E=0.141277; u_rms=0.531559; CFL=0.1361
+t=19.000; saved=0/300; E=0.142107; u_rms=0.533117; CFL=0.1713
+t=20.000; saved=0/300; E=0.144651; u_rms=0.537868; CFL=0.1625
+t=21.000; saved=0/300; E=0.145842; u_rms=0.540077; CFL=0.1788
+t=22.000; saved=0/300; E=0.138811; u_rms=0.526898; CFL=0.1663
+t=23.000; saved=0/300; E=0.138456; u_rms=0.526224; CFL=0.1594
+t=24.000; saved=0/300; E=0.140535; u_rms=0.530160; CFL=0.1646
+t=25.000; saved=0/300; E=0.137566; u_rms=0.524531; CFL=0.1579
+t=26.000; saved=10/300; E=0.137476; u_rms=0.524358; CFL=0.1702
+t=27.000; saved=20/300; E=0.134482; u_rms=0.518618; CFL=0.1873
+t=28.000; saved=30/300; E=0.134395; u_rms=0.518449; CFL=0.1599
+t=29.000; saved=40/300; E=0.133144; u_rms=0.516030; CFL=0.1837
+t=30.000; saved=50/300; E=0.136366; u_rms=0.522238; CFL=0.1825
+t=31.000; saved=60/300; E=0.139598; u_rms=0.528390; CFL=0.1771
+t=32.000; saved=70/300; E=0.142216; u_rms=0.533321; CFL=0.2167
+t=33.000; saved=80/300; E=0.143509; u_rms=0.535740; CFL=0.1558
+t=34.000; saved=90/300; E=0.142801; u_rms=0.534418; CFL=0.1578
+t=35.000; saved=100/300; E=0.142748; u_rms=0.534317; CFL=0.1867
+t=36.000; saved=110/300; E=0.143451; u_rms=0.535633; CFL=0.1816
+t=37.000; saved=120/300; E=0.146257; u_rms=0.540845; CFL=0.1543
+t=38.000; saved=130/300; E=0.147969; u_rms=0.544002; CFL=0.1666
+t=39.000; saved=140/300; E=0.145111; u_rms=0.538722; CFL=0.1795
+T40_CHECK mean E(25,30]=0.1353543; mean E(35,40]=0.1447515; post-spinup u_rms=0.530179
+t=40.000; saved=150/300; E=0.141535; u_rms=0.532043; CFL=0.1660
+t=41.000; saved=160/300; E=0.140503; u_rms=0.530100; CFL=0.1477
+t=42.000; saved=170/300; E=0.143629; u_rms=0.535965; CFL=0.1588
+t=43.000; saved=180/300; E=0.147284; u_rms=0.542742; CFL=0.1740
+t=44.000; saved=190/300; E=0.150521; u_rms=0.548673; CFL=0.1711
+t=45.000; saved=200/300; E=0.147642; u_rms=0.543401; CFL=0.1647
+t=46.000; saved=210/300; E=0.149483; u_rms=0.546779; CFL=0.1976
+t=47.000; saved=220/300; E=0.147791; u_rms=0.543674; CFL=0.1604
+t=48.000; saved=230/300; E=0.148400; u_rms=0.544793; CFL=0.1822
+t=49.000; saved=240/300; E=0.147414; u_rms=0.542981; CFL=0.1634
+t=50.000; saved=250/300; E=0.150220; u_rms=0.548124; CFL=0.2014
+t=51.000; saved=260/300; E=0.150717; u_rms=0.549030; CFL=0.1859
+t=52.000; saved=270/300; E=0.150168; u_rms=0.548029; CFL=0.1733
+t=53.000; saved=280/300; E=0.147689; u_rms=0.543487; CFL=0.1688
+t=54.000; saved=290/300; E=0.143630; u_rms=0.535967; CFL=0.1485
+t=55.000; saved=300/300; E=0.141666; u_rms=0.532290; CFL=0.1507
+Time = 612.2811379432678
+Fastest = (0.00994110107421875, 0.6777839660644531)
+Slowest = (0.010022163391113281, 0.6788637638092041)
+SOLVER_DONE /data2/user/ll/稀疏重建任务/N-S方程数据集下载/Re=5000/runs/20261217T051325Z/NS2D_ThreeVortices_OU_Re5000.nc
+VALIDATED {"frames": 300, "grid": [512, 512], "time_range": [25.1, 55.0], "seed": 20261217, "velocity_rms_after_spinup": 0.5363336041225697, "forcing_rms_after_spinup": 0.24942084138176832, "energy_means_for_5_unit_windows_after_t25": [0.13535428736074834, 0.14152891143463472, 0.14475145329361716, 0.14533358744459945, 0.14849947806327826, 0.14749348713643787], "maximum_CFL": 0.2166978073105627, "maximum_divergence_rms": 2.881802028736037e-13, "maximum_absolute_mean_vorticity": 5.551115123125783e-17}
+From NS2D_ThreeVortices_OU_Re5000.nc: 300 frames at 512 × 512 per field
+RMS drops (%): u 3.164989, v -7.008553, vorticity -0.018930
+PUBLISHED /data/261212_ICLR稀疏重建数/261317_N-S方程(Re=5000)/ThreeVortices_OU
